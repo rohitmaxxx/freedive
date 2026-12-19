@@ -1,0 +1,8 @@
+{
+  "about": "Models that passed the Freedive benchmark. freedive models marks them 'tested with Freedive'. Add an id only after it passes the benchmark.",
+  "updated": "2026-12-15",
+  "models": {
+    "openrouter": [],
+    "vercel": []
+  }
+}

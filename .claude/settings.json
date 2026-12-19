@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "allow": [
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "Bash(git show:*)",
+      "Bash(git blame:*)",
+      "Bash(.venv/bin/python -m pytest:*)",
+      "Bash(app/scripts/test.sh:*)",
+      "Bash(make test:*)",
+      "Bash(make test-python:*)",
+      "Bash(make test-swift:*)",
+      "Bash(make test-protocol:*)",
+      "Bash(make test-gate-parity:*)",
+      "Bash(make test-lines-parity:*)",
+      "Bash(make test-clients:*)",
+      "Bash(make ci:*)",
+      "Bash(make ci-lint:*)",
+      "Bash(make ci-schema:*)",
+      "Bash(make ci-python:*)",
+      "Bash(make ci-rust:*)",
+      "Bash(make ci-swift:*)",
+      "Bash(make ci-swift-lint:*)",
+      "Bash(make ci-leaks:*)",
+      "Bash(make ci-conflicts:*)",
+      "Bash(scripts/validate.sh:*)",
+      "Bash(scripts/test.sh:*)",
+      "Bash(python3 scripts/check_brand.py:*)",
+      "Bash(python3 scripts/check_docs.py:*)",
+      "Bash(cargo test --locked --manifest-path clients/Cargo.toml:*)",
+      "Bash(cargo fmt --manifest-path clients/Cargo.toml --all --check:*)",
+      "Bash(swift build --package-path app:*)",
+      "Bash(app/.build/debug/FreediveApp --render-onboarding:*)"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Bash(git push:*)",
+      "Bash(rm -rf:*)",
+      "Bash(git reset --hard:*)",
+      "Bash(git clean:*)",
+      "Bash(freedive run --live:*)",
+      "Bash(.venv/bin/freedive run --live:*)",
+      "Bash(.venv/bin/python -m freedive.cli run --live:*)"
+    ]
+  }
+}
